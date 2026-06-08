@@ -1,0 +1,27 @@
+# Weather Analytics API
+
+Run-->
+
+npm install
+npm run dev
+
+## Environment Variables
+
+.env-->
+PORT=5000
+DATABASE_URL=your_database_url
+
+
+## Database
+
+sql-->
+CREATE TABLE weather_logs (
+    id SERIAL PRIMARY KEY,
+    city VARCHAR(100),
+    temperature FLOAT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+API endpoints-->
+POST: http://localhost:5000/analytics/cities
+GET: http://localhost:5000/analytics/city/Delhi
